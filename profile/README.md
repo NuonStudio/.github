@@ -6,25 +6,29 @@
 
 <p align="center">
   <strong>Native apps. Light by design.</strong><br />
-  We’re an independent software studio building desktop apps with Nuon, our own rendering engine written in Rust.
+  We’re an independent software studio focused on embedded graphics and native desktop apps.
 </p>
 
 <p align="center">
   <strong>English</strong> · <a href="https://github.com/NuonStudio/.github/blob/main/profile/README.zh-CN.md">简体中文</a>
 </p>
 
+## [Nuon Engine](https://nuonstudio.github.io/nuon/)
+
+**One design. Every pixel in place.**
+
+We put 20 years of rendering experience into Nuon, our cross-platform 2D engine written in Rust. It’s designed for embedded products that need responsive interfaces with limited memory and power.
+
+**Applications** · Wearables, smart appliances, in-car displays, industrial instruments and professional desktop tools.
+
+**[Ask about commercial licensing for Nuon](mailto:nuonstudio.dev@gmail.com?subject=Nuon%20Engine%20Commercial%20Licensing)** · [Explore applications](https://nuonstudio.github.io/nuon/#applications)
+
 ## [GitUI](https://nuonstudio.github.io/gitui/)
 
 **Every frame counts. So does every watt.**
 
-We built our Git client for Mac in Rust, right down to the renderer, with a goal of zero dropped frames while scrolling. On Apple Silicon, laying out 5,000 commits takes about **1.2 ms**. Switching commits takes **under 1 ms** of partial redraw time. Pause to read and the refresh timer stays off, with **0% CPU** measured at idle.
+Scroll through years of changes in one fluid motion. Pause to read a line and GitUI goes quiet, too.
 
-Edit a change right in the diff or open the built-in editor. **GitUI Pro** adds native Markdown previews and semantic diffs. Connect to a server over SSH and work with the same commit graph, editor and terminal.
+Trace the history of documents, designs and code in a native Git client for Mac. GitUI Free includes a text editor. GitUI Pro adds document and image comparisons and SSH workspaces.
 
-## [Nuon Engine](https://nuonstudio.github.io/nuon/)
-
-**Always ready. Rarely busy.**
-
-Nuon combines ν (nu), the symbol for the neutrino, with “on.” Our in-house Rust engine renders entirely on your device. Its smallest embedded core is about **26 KB**. On Mac, it draws only the regions that change, directly with Metal and without a WebView.
-
-[Website](https://nuonstudio.github.io/) · [Licensing and inquiries](mailto:nuonstudio.dev@gmail.com)
+[Website](https://nuonstudio.github.io/) · [Contact](mailto:nuonstudio.dev@gmail.com)

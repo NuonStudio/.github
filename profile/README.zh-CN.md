@@ -1,37 +1,30 @@
 <p align="center">
-  <img src="./assets/nuonstudio.svg" width="80" alt="NuonStudio" />
+  <img src="./assets/nuonstudio.svg" width="80" alt="" />
 </p>
 
 <h1 align="center">NuonStudio</h1>
 
 <p align="center">
-  <strong>独立软件工作室，以纯自研渲染引擎打造超越原生的桌面软件。</strong><br />
-  高效 GPU 渲染 · 极低内存 · 极致节能 · 零 WebView
+  <strong>轻快的体验，从底层开始。</strong><br />
+  我们是一家独立软件工作室，基于自研的 Rust 渲染引擎 Nuon，打造轻量的原生桌面应用。
 </p>
 
 <p align="center">
   <a href="./README.md">English</a> · <strong>简体中文</strong>
 </p>
 
-<p align="center">
-  <a href="https://nuonstudio.github.io">官方网站</a> ·
-  <a href="https://github.com/NuonStudio/GitUI">GitUI</a> ·
-  <a href="mailto:nuonstudio.dev@gmail.com">联系我们</a>
-</p>
+## [GitUI](https://nuonstudio.github.io/gitui/)
 
----
+**每一帧，都要快。每一瓦，都要省。**
 
-**NuonStudio** 是一家独立软件工作室，基于纯自研渲染引擎 **Nuon** 打造一系列桌面软件。Nuon 从底层渲染管线与内存模型出发，可从数十 KB 级嵌入式 MCU 平滑扩展至全功能桌面端，兼顾极速 GPU 渲染效率、极低内存占用与极致节能表现，在流畅度与资源克制上全面超越 Electron、Tauri、Qt 及原生 SwiftUI / AppKit 等界面框架。
+我们用 Rust 从渲染引擎写起，目标是让这款 Mac Git 客户端在连续滚动时也能做到零掉帧。在 Apple Silicon Mac 上，5,000 条提交的图布局约需 **1.2 毫秒**，切换提交时局部重绘 **不到 1 毫秒**。停下来读代码，界面停止定时刷新，空闲 CPU 占用实测为 **0%**。
 
-## 产品与技术
+审阅时发现问题，直接在差异块里改，或打开内置编辑器。**GitUI Pro** 还支持原生 Markdown 预览与语义对比。通过 SSH 连接远程服务器，依然用熟悉的提交图、编辑器和终端工作。
 
-| 项目 | 简介 |
-| :--- | :--- |
-| **Nuon 引擎** | 基于 Rust 构建的纯自研可扩展 2D 渲染引擎，支持从数十 KB 级嵌入式 MCU（最小内核约 26 KB）一路扩展至 Apple Metal 与跨平台桌面应用，主打极低内存、极致节能与亚毫秒级渲染效率。 |
-| **[GitUI](https://github.com/NuonStudio/GitUI)** | 首款基于 Nuon 打造的旗舰 Git 桌面客户端——极小安装包、瞬启零卡顿，面对超大仓库依然毫秒级响应；覆盖完整 Git 工作流，并内置 SSH 远程工作区、集成终端与原生 Markdown / 富媒体审阅等进阶能力。 |
+## [Nuon 引擎](https://nuonstudio.github.io/nuon/)
 
-## 联系与合作
+**随时响应，无需时刻运转。**
 
-- **官方网站**：[nuonstudio.github.io](https://nuonstudio.github.io)
-- **GitHub 组织**：[github.com/NuonStudio](https://github.com/NuonStudio)
-- **商务与授权咨询**：[nuonstudio.dev@gmail.com](mailto:nuonstudio.dev@gmail.com)
+Nuon 的名字来自中微子的符号 ν（nu）和 on，寓意轻盈与随时响应。这款纯 Rust 自研 2D 引擎在设备本地完成渲染，嵌入式最小内核约 **26 KB**。在 Mac 上，它直接通过 Metal 绘制界面，只重绘发生变化的区域，无需 WebView。
+
+[官方网站](https://nuonstudio.github.io/) · [合作与授权咨询](mailto:nuonstudio.dev@gmail.com)

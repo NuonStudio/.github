@@ -15,20 +15,20 @@
 
 ## [Nuon 引擎](https://nuonstudio.github.io/nuon/)
 
-**跨越平台，精确到每个像素。**
+**极致的体验。极致的节能。**
 
-Nuon 是我们用 Rust 打造的跨平台 2D 渲染引擎，凝聚了 20 年的渲染经验。它尤其适合需要兼顾流畅度、内存和续航的嵌入式产品。
+Nuon 面向[可穿戴设备、医疗设备和工业仪表](https://nuonstudio.github.io/nuon/#applications)。滑动时画面跟手，静止时暂停绘制，减少耗电。引擎由我们用纯 Rust 开发，无第三方依赖，嵌入式渲染核心[运行时零堆分配](https://nuonstudio.github.io/nuon/#memory)。
 
-**应用场景** · 智能穿戴、智能家电、车载中控、工业仪表与专业桌面工具。
+**[M5Stack 真机实测](https://nuonstudio.github.io/nuon/m5stack/)** · 在同一块 ESP32 上，两套固件均经过调优。双声道电平和热力图同时更新时，Nuon 的绘制速度达到 LVGL 9.6.1 的 **6.96 倍**，单帧耗时降低 **85.7%**。
 
-**[咨询 Nuon 商业授权](mailto:nuonstudio.dev@gmail.com?subject=Nuon%20Engine%20Commercial%20Licensing)** · [探索应用场景](https://nuonstudio.github.io/nuon/#applications)
+咨询商业授权和技术服务 · **[nuonstudio.dev@gmail.com](mailto:nuonstudio.dev@gmail.com?subject=Nuon%20Licensing%20and%20Services)**
 
 ## [GitUI](https://nuonstudio.github.io/gitui/)
 
 **每一帧，都要快。每一瓦，都要省。**
 
-快速翻过几年的改动，依然流畅跟手。停下来细读一行字，GitUI 也跟着安静下来。
+GitUI 是基于 Nuon 的原生 Mac Git 客户端。快速翻过几年的提交记录，画面依然流畅。停下来细读一行字，界面也随之停止刷新。
 
-用这款原生 Mac Git 客户端追溯文档、设计稿和代码的演进。免费版自带文本编辑器，专业版还支持图文对比和 SSH 远程工作区。
+审阅 Markdown 时，可以直接在差异视图里编辑新版的段落、表格和代码块。[试着改一行 README](https://nuonstudio.github.io/gitui/#markdown)。
 
-[官方网站](https://nuonstudio.github.io/) · [联系我们](mailto:nuonstudio.dev@gmail.com)
+[下载 GitUI](https://nuonstudio.github.io/gitui/#download) · [NuonStudio 官网](https://nuonstudio.github.io/)

@@ -15,20 +15,20 @@
 
 ## [Nuon Engine](https://nuonstudio.github.io/nuon/)
 
-**One design. Every pixel in place.**
+**Fluid motion. Minimal power.**
 
-We put 20 years of rendering experience into Nuon, our cross-platform 2D engine written in Rust. It’s designed for embedded products that need responsive interfaces with limited memory and power.
+Nuon keeps interfaces responsive on [wearables, medical devices and industrial instruments](https://nuonstudio.github.io/nuon/#applications). When the screen is still, it pauses rendering to save power. We built Nuon entirely in Rust with no third-party dependencies. Its embedded rendering core [allocates no heap memory at runtime](https://nuonstudio.github.io/nuon/#memory).
 
-**Applications** · Wearables, smart appliances, in-car displays, industrial instruments and professional desktop tools.
+**[M5Stack benchmark](https://nuonstudio.github.io/nuon/m5stack/)** · We tuned both builds on the same ESP32. With stereo level meters and a heatmap updating together, Nuon rendered at **6.96×** the speed of LVGL 9.6.1 and took **85.7% less time per frame**.
 
-**[Ask about commercial licensing for Nuon](mailto:nuonstudio.dev@gmail.com?subject=Nuon%20Engine%20Commercial%20Licensing)** · [Explore applications](https://nuonstudio.github.io/nuon/#applications)
+Commercial licensing and technical services · **[nuonstudio.dev@gmail.com](mailto:nuonstudio.dev@gmail.com?subject=Nuon%20Licensing%20and%20Services)**
 
 ## [GitUI](https://nuonstudio.github.io/gitui/)
 
 **Every frame counts. So does every watt.**
 
-Scroll through years of changes in one fluid motion. Pause to read a line and GitUI goes quiet, too.
+GitUI is a native Git client for Mac built on Nuon. Scroll smoothly through years of commits. Pause to read a line and GitUI stops redrawing the view.
 
-Trace the history of documents, designs and code in a native Git client for Mac. GitUI Free includes a text editor. GitUI Pro adds document and image comparisons and SSH workspaces.
+Review a Markdown diff and edit paragraphs, tables and code blocks directly on the revised side. [Try editing a README](https://nuonstudio.github.io/gitui/#markdown).
 
-[Website](https://nuonstudio.github.io/) · [Contact](mailto:nuonstudio.dev@gmail.com)
+[Download GitUI](https://nuonstudio.github.io/gitui/#download) · [NuonStudio website](https://nuonstudio.github.io/)

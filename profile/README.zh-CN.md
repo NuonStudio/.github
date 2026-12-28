@@ -29,6 +29,6 @@ Nuon 面向[可穿戴设备、医疗设备和工业仪表](https://nuonstudio.gi
 
 GitUI 是基于 Nuon 的原生 Mac Git 客户端。快速翻过几年的提交记录，画面依然流畅。停下来细读一行字，界面也随之停止刷新。
 
-审阅 Markdown 时，可以直接在差异视图里编辑新版的段落、表格和代码块。[试着改一行 README](https://nuonstudio.github.io/gitui/#markdown)。
+审阅 Markdown 时，可以直接在差异视图里编辑新版的段落、表格和代码块。
 
 [下载 GitUI](https://nuonstudio.github.io/gitui/#download) · [NuonStudio 官网](https://nuonstudio.github.io/)

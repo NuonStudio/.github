@@ -29,6 +29,6 @@ Commercial licensing and technical services · **[nuonstudio.dev@gmail.com](mail
 
 GitUI is a native Git client for Mac built on Nuon. Scroll smoothly through years of commits. Pause to read a line and GitUI stops redrawing the view.
 
-Review a Markdown diff and edit paragraphs, tables and code blocks directly on the revised side. [Try editing a README](https://nuonstudio.github.io/gitui/#markdown).
+Review a Markdown diff and edit paragraphs, tables and code blocks directly on the revised side.
 
 [Download GitUI](https://nuonstudio.github.io/gitui/#download) · [NuonStudio website](https://nuonstudio.github.io/)

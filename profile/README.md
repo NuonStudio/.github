@@ -23,15 +23,15 @@ Nuon keeps interfaces responsive on [wearables, medical devices and industrial i
 
 Commercial licensing and technical services · **[nuonstudio.dev@gmail.com](mailto:nuonstudio.dev@gmail.com?subject=Nuon%20Licensing%20and%20Services)**
 
-## [GitUI](https://nuonstudio.github.io/gitui/)
+## [nGit](https://nuonstudio.github.io/ngit/)
 
 **Every frame counts. So does every watt.**
 
-GitUI is a native Git client for Mac built on Nuon. Scroll smoothly through years of commits. Pause to read a line and GitUI stops redrawing the view.
+nGit is a native Git client for Mac built on Nuon. Scroll smoothly through years of commits. Pause to read a line and nGit stops redrawing the view.
 
 Review a Markdown diff and edit paragraphs, tables and code blocks directly on the revised side.
 
-[Download on GitHub](https://github.com/NuonStudio/GitUI/releases) · [Installation guide](https://nuonstudio.github.io/gitui/#install) · [GitUI website](https://nuonstudio.github.io/gitui/)
+[Download on GitHub](https://github.com/NuonStudio/nGit/releases) · [Installation guide](https://nuonstudio.github.io/ngit/#install) · [nGit website](https://nuonstudio.github.io/ngit/)
 
 ## [nTerm](https://nuonstudio.github.io/nterm/)
 

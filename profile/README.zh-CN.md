@@ -23,15 +23,15 @@ Nuon 面向[可穿戴设备、医疗设备和工业仪表](https://nuonstudio.gi
 
 咨询商业授权和技术服务 · **[nuonstudio.dev@gmail.com](mailto:nuonstudio.dev@gmail.com?subject=Nuon%20Licensing%20and%20Services)**
 
-## [GitUI](https://nuonstudio.github.io/gitui/?lang=zh)
+## [nGit](https://nuonstudio.github.io/ngit/?lang=zh)
 
 **每一帧，都要快。每一瓦，都要省。**
 
-GitUI 是基于 Nuon 的原生 Mac Git 客户端。快速翻过几年的提交记录，画面依然流畅。停下来细读一行字，界面也随之停止刷新。
+nGit 是基于 Nuon 的原生 Mac Git 客户端。快速翻过几年的提交记录，画面依然流畅。停下来细读一行字，界面也随之停止刷新。
 
 审阅 Markdown 时，可以直接在差异视图里编辑新版的段落、表格和代码块。
 
-[在 GitHub 下载](https://github.com/NuonStudio/GitUI/releases) · [安装说明](https://nuonstudio.github.io/gitui/?lang=zh#install) · [GitUI 官网](https://nuonstudio.github.io/gitui/?lang=zh)
+[在 GitHub 下载](https://github.com/NuonStudio/nGit/releases) · [安装说明](https://nuonstudio.github.io/ngit/?lang=zh#install) · [nGit 官网](https://nuonstudio.github.io/ngit/?lang=zh)
 
 ## [nTerm](https://nuonstudio.github.io/nterm/?lang=zh)
 

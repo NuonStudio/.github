@@ -13,17 +13,17 @@
   <strong>English</strong> · <a href="https://github.com/NuonStudio/.github/blob/main/profile/README.zh-CN.md">简体中文</a>
 </p>
 
-## [Nuon Engine](https://nuonstudio.github.io/nuon/)
+## [Nuon Engine](https://nuonstudio.pages.dev/nuon/)
 
 **Fluid motion. Minimal power.**
 
-Nuon keeps interfaces responsive on [wearables, medical devices and industrial instruments](https://nuonstudio.github.io/nuon/#applications). When the screen is still, it pauses rendering to save power. Its embedded rendering core is built entirely in Rust with no third-party dependencies and [allocates no heap memory at runtime](https://nuonstudio.github.io/nuon/#memory).
+Nuon keeps interfaces responsive on [wearables, medical devices and industrial instruments](https://nuonstudio.pages.dev/nuon/#applications). When the screen is still, it pauses rendering to save power. Its embedded rendering core is built entirely in Rust with no third-party dependencies and [allocates no heap memory at runtime](https://nuonstudio.pages.dev/nuon/#memory).
 
-**[M5Stack benchmark](https://nuonstudio.github.io/nuon/m5stack/)** · We tuned both builds on the same ESP32. With stereo level meters and a heatmap updating together, Nuon rendered at **6.96×** the speed of LVGL 9.6.1 and took **85.7% less time per frame**.
+**[M5Stack benchmark](https://nuonstudio.pages.dev/nuon/m5stack/)** · We tuned both builds on the same ESP32. With stereo level meters and a heatmap updating together, Nuon rendered at **6.96×** the speed of LVGL 9.6.1 and took **85.7% less time per frame**.
 
 Commercial licensing and technical services · **[nuonstudio.dev@gmail.com](mailto:nuonstudio.dev@gmail.com?subject=Nuon%20Licensing%20and%20Services)**
 
-## [nGit](https://nuonstudio.github.io/ngit/)
+## [nGit](https://nuonstudio.pages.dev/ngit/)
 
 **Every frame counts. So does every watt.**
 
@@ -31,12 +31,12 @@ nGit is a native Git client for Mac built on Nuon. Scroll smoothly through years
 
 Review a Markdown diff and edit paragraphs, tables and code blocks directly on the revised side.
 
-[Download on GitHub](https://github.com/NuonStudio/nGit/releases) · [Installation guide](https://nuonstudio.github.io/ngit/#install) · [nGit website](https://nuonstudio.github.io/ngit/)
+[Download on GitHub](https://github.com/NuonStudio/nGit/releases) · [Installation guide](https://nuonstudio.pages.dev/ngit/#install) · [nGit website](https://nuonstudio.pages.dev/ngit/)
 
-## [nTerm](https://nuonstudio.github.io/nterm/)
+## [nTerm](https://nuonstudio.pages.dev/nterm/)
 
 **Responsive typing. Smooth scrolling.**
 
 nTerm is a free native terminal for Apple silicon Macs built on Nuon. On our test Mac, it opened in **235 ms**, used **95% less CPU** running `htop` and **74% less CPU** during fast log scrolling than iTerm2 3.7.11.
 
-[Download on GitHub](https://github.com/NuonStudio/nTerm/releases) · [Installation guide](https://nuonstudio.github.io/nterm/#install) · [nTerm website](https://nuonstudio.github.io/nterm/) · [NuonStudio website](https://nuonstudio.github.io/)
+[Download on GitHub](https://github.com/NuonStudio/nTerm/releases) · [Installation guide](https://nuonstudio.pages.dev/nterm/#install) · [nTerm website](https://nuonstudio.pages.dev/nterm/) · [NuonStudio website](https://nuonstudio.pages.dev/)
